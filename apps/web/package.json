@@ -13,7 +13,7 @@
   "dependencies": {
     "@rinkair/core": "1.0.0",
     "@rinkair/rules": "1.0.0",
-    "preact": "^10.29.8"
+    "preact": "^11.3.0"
   },
   "devDependencies": {
     "@preact/preset-vite": "^2.10.6",
