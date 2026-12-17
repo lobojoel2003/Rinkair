@@ -1,0 +1,44 @@
+{
+  "name": "@rinkair/rules",
+  "version": "1.0.0",
+  "description": "Indoor ice rink air quality rule packs (CO and NO2 limits, testing cadence and response steps) for Massachusetts, Minnesota, Rhode Island and a voluntary-guidance default.",
+  "license": "Apache-2.0",
+  "author": "Joel Stain Lobo",
+  "homepage": "https://github.com/lobojoel2003/Rinkair/tree/main/packages/rules#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lobojoel2003/Rinkair.git",
+    "directory": "packages/rules"
+  },
+  "keywords": [
+    "ice rink",
+    "ice arena",
+    "carbon monoxide",
+    "nitrogen dioxide",
+    "indoor air quality",
+    "ice resurfacer"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
