@@ -1,0 +1,55 @@
+{
+  "name": "rinkair",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Air quality checks for ice rinks with fuel-burning resurfacers: schedule-driven CO/NO2 testing, records, response checklists and a public status page.",
+  "license": "AGPL-3.0-or-later",
+  "author": "Joel Stain Lobo",
+  "homepage": "https://github.com/lobojoel2003/Rinkair#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lobojoel2003/Rinkair.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lobojoel2003/Rinkair/issues"
+  },
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build -w @rinkair/web && npm run build -w @rinkair/server",
+    "build:rules": "npm run build -w @rinkair/rules",
+    "start": "node --disable-warning=ExperimentalWarning dist/server.mjs",
+    "typecheck": "tsc -p packages/rules && tsc -p packages/core && tsc -p apps/server && tsc -p apps/web && tsc -p e2e",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "demo": "node scripts/demo.mjs",
+    "screenshots": "node scripts/screenshots.mjs",
+    "release:bump": "node scripts/bump-version.mjs",
+    "release:notes": "node scripts/release-notes.mjs",
+    "ci": "npm run lint && npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^24.19.5",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
+  }
+}

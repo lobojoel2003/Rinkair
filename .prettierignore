@@ -1,0 +1,11 @@
+node_modules
+dist
+coverage
+package-lock.json
+LICENSE
+packages/rules/LICENSE
+docs/images
+test-results
+playwright-report
+apps/web/dev-dist
+*.svg
