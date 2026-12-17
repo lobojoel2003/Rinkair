@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "paths": {
+      "@rinkair/rules": ["../../packages/rules/src/index.ts"],
+      "@rinkair/core": ["../../packages/core/src/index.ts"]
+    }
+  },
+  "include": ["src", "test"]
+}
