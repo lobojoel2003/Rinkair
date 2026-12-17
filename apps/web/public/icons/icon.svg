@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Rinkair">
+  <defs>
+    <linearGradient id="rinkair-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2f4d"/>
+      <stop offset="1" stop-color="#0e6fb8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#rinkair-bg)"/>
+  <path d="M104 150H304a42 42 0 1 0-42-42" fill="none" stroke="#7ee8bc" stroke-width="30" stroke-linecap="round"/>
+  <path d="M104 210H364a32 32 0 1 1-32 32" fill="none" stroke="#bff3dc" stroke-width="30" stroke-linecap="round"/>
+  <rect x="88" y="290" width="336" height="150" rx="75" fill="#eef8ff"/>
+  <line x1="256" y1="290" x2="256" y2="440" stroke="#e5484d" stroke-width="12"/>
+  <line x1="190" y1="290" x2="190" y2="440" stroke="#2f80d1" stroke-width="8"/>
+  <line x1="322" y1="290" x2="322" y2="440" stroke="#2f80d1" stroke-width="8"/>
+  <circle cx="256" cy="365" r="28" fill="none" stroke="#2f80d1" stroke-width="8"/>
+</svg>
