@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in Rinkair does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown under More → About, or at /api/health
+      placeholder: 1.0.0 (build 42, abc1234)
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      multiple: true
+      options:
+        - Phone
+        - Tablet
+        - Computer
+        - Public page
+        - Docker / server
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Browser, rule pack, screenshots or logs. Do not include passwords or personal details.

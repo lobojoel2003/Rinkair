@@ -1,0 +1,31 @@
+name: Rule correction or new rule pack
+description: A limit, cadence or step in a rule pack is wrong, out of date or missing
+labels: [rules]
+body:
+  - type: input
+    id: pack
+    attributes:
+      label: Jurisdiction or pack
+      placeholder: Minnesota
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the official text
+      placeholder: https://…
+    validations:
+      required: true
+  - type: textarea
+    id: wording
+    attributes:
+      label: Exact wording
+      description: Quote the regulation or guidance text.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change in Rinkair?
+    validations:
+      required: true

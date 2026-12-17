@@ -1,0 +1,19 @@
+# Run Rinkair with Docker Compose:
+#   docker compose up -d
+# then open http://localhost:8080 and follow the first-run setup.
+services:
+  rinkair:
+    image: ghcr.io/lobojoel2003/rinkair:latest
+    restart: unless-stopped
+    ports:
+      - '8080:8080'
+    environment:
+      # The address people use to reach Rinkair; used in QR codes and calendar feeds.
+      RINKAIR_PUBLIC_URL: http://localhost:8080
+      # Set to 1 when Rinkair runs behind a reverse proxy that sets X-Forwarded-* headers.
+      RINKAIR_TRUST_PROXY: '0'
+    volumes:
+      - rinkair-data:/data
+
+volumes:
+  rinkair-data:
