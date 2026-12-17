@@ -118,7 +118,7 @@ jobs:
           if [ "${{ needs.verify.outputs.prerelease }}" = "true" ]; then flags+=(--prerelease); else flags+=(--latest); fi
           if gh release view "${TAG}" > /dev/null 2>&1; then
             gh release upload "${TAG}" release/* --clobber
-            gh release edit "${TAG}" --notes-file release-notes.md
+            gh release edit "${TAG}" --title "Rinkair v${{ needs.verify.outputs.version }}" --notes-file release-notes.md
           else
             gh release create "${TAG}" release/* "${flags[@]}"
           fi
