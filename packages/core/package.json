@@ -1,0 +1,14 @@
+{
+  "name": "@rinkair/core",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rinkair scheduling engine: resurfacing expansion, check planning, compliance, iCalendar and CSV helpers.",
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@rinkair/rules": "1.0.0"
+  }
+}
